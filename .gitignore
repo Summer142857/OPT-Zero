@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+output/
+logs/
+eval/results/
+*.log
+*.lp
+*.mps
+*.sol
+*.ilp
+sample_output/
