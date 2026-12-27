@@ -189,24 +189,6 @@ Both roles answer in a fixed block format inside `<answer>…</answer>`:
 ###end
 ```
 
-## Benchmark data
-
-`eval/data/testset/` contains the cleaned test sets used in the paper (1,492
-problems), taken from the public cleaned suite of Xiao et al. (2025), "A Survey
-of Optimization Modeling Meets LLMs: Progress and Future Directions" (IJCAI
-2025). The ReSocratic set is the cleaned evaluation set released with
-OptiBench/ReSocratic. These files are third-party data under their original
-licenses, not the Apache 2.0 license of this repository. Please cite the
-original work when you use them.
-
-| Benchmark | Problems | Source | License |
-|---|---|---|---|
-| NL4Opt | 213 | Ramamonjison et al. (2023), https://github.com/nl4opt/nl4opt-competition | MIT |
-| MAMO-EasyLP | 545 | Huang et al. (2024), https://github.com/FreedomIntelligence/Mamo | CC BY-SA 4.0 |
-| MAMO-ComplexLP | 111 | Huang et al. (2024), https://github.com/FreedomIntelligence/Mamo | CC BY-SA 4.0 |
-| NLP4LP | 178 | AhmadiTeshnizi et al. (2024), https://huggingface.co/datasets/udell-lab/NLP4LP | CC BY-NC 4.0 |
-| IndustryOR | 42 | Huang et al. (2025), https://huggingface.co/datasets/CardinalOperations/IndustryOR | CC BY-NC 4.0 |
-| ReSocratic | 403 | Yang et al. (2025), https://github.com/yangzhch6/ReSocratic | Apache 2.0 |
 
 ## Citation
 
@@ -220,14 +202,6 @@ If you find OPT-Zero useful, please cite:
   year      = {2027}
 }
 ```
-
-## Acknowledgments
-
-This work used the Dutch national e-infrastructure with the support of the SURF
-Cooperative using grant no. EINF-18109. Training is built on
-[ms-swift](https://github.com/modelscope/ms-swift) and
-[vLLM](https://github.com/vllm-project/vllm), and solver feedback comes from
-[Gurobi](https://www.gurobi.com/).
 
 ## License
 
